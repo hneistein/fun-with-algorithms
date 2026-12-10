@@ -46,7 +46,7 @@ Split x and y into n/2-digit numbers (find the midpoint): a = 56, b = 78, c = 12
 	2. p2 = passing in b and d
 	3. p3 = passing in a + b and c + d
 
-![[Pasted image 20261210100038.png]]
+![Recursive calls walkthrough](image.png)
 
 5. Once the recursions are complete, the results are used to calculate the *middle*. Coded as *middle = p3 - p1 - p2*
 6. We now have all the pieces to properly calculate the product using the katasuba algorithm, coded as: *(p1 * (10 ** (2 * m))) + (middle * power_of_10) + p2*
